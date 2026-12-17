@@ -1,0 +1,387 @@
+[
+ {
+  "name": "g_lrt",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_lwv",
+  "min": 0,
+  "max": 3,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_lsy",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_ldv",
+  "min": 0,
+  "max": 5,
+  "init": 3,
+  "step": 1
+ },
+ {
+  "name": "g_rng",
+  "min": 0,
+  "max": 3,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_octave",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_vmod",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_pwv",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_pws",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_tune",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_strch",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_sqv",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_swv",
+  "min": 0,
+  "max": 100,
+  "init": 100,
+  "step": 0.01
+ },
+ {
+  "name": "g_sblv",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_sbm",
+  "min": 0,
+  "max": 2,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_nzv",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cut",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_res",
+  "min": 0,
+  "max": 100,
+  "init": 20,
+  "step": 0.01
+ },
+ {
+  "name": "g_fenv",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_fmod",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_kyb",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_vcam",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_envm",
+  "min": 0,
+  "max": 2,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_ea",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ed",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_es",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_er",
+  "min": 0,
+  "max": 100,
+  "init": 25,
+  "step": 0.01
+ },
+ {
+  "name": "g_punch",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_glt",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_glm",
+  "min": 0,
+  "max": 2,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_prio",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_bendv",
+  "min": 0,
+  "max": 12,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_bendf",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_wrange",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_velf",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_vela",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_atf",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ata",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_drv",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_dbl",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_vol",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_choon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_chorate",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_chodepth",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_chomix",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlyon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_dlydiv",
+  "min": 0,
+  "max": 7,
+  "init": 4,
+  "step": 1
+ },
+ {
+  "name": "g_dlyfb",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlymix",
+  "min": 0,
+  "max": 100,
+  "init": 25,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlytone",
+  "min": 0,
+  "max": 100,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlypp",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_revon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_revsize",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_revdamp",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_revmix",
+  "min": 0,
+  "max": 100,
+  "init": 22,
+  "step": 0.01
+ }
+]

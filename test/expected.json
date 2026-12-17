@@ -1,0 +1,62 @@
+{
+ "all-notes-off.json": {
+  "samples": 144000,
+  "rms": 0.2651227061,
+  "peak": 0.7776751407
+ },
+ "fx-all.json": {
+  "samples": 288000,
+  "rms": 0.1233277831,
+  "peak": 0.7762216154
+ },
+ "gate-vca-drive-dbl.json": {
+  "samples": 192000,
+  "rms": 0.2894443266,
+  "peak": 0.4892296439
+ },
+ "init-note.json": {
+  "samples": 192000,
+  "rms": 0.1319828279,
+  "peak": 0.7305194101
+ },
+ "lfo-trig-sh.json": {
+  "samples": 240000,
+  "rms": 0.1252919025,
+  "peak": 0.9362158353
+ },
+ "mod-bend-wheel-touch.json": {
+  "samples": 240000,
+  "rms": 0.05373129453,
+  "peak": 0.2979765565
+ },
+ "prio-last.json": {
+  "samples": 192000,
+  "rms": 0.1144629419,
+  "peak": 0.7305194101
+ },
+ "prio-low.json": {
+  "samples": 192000,
+  "rms": 0.1713132622,
+  "peak": 0.772199407
+ },
+ "pwm-sub-noise.json": {
+  "samples": 192000,
+  "rms": 0.2208059327,
+  "peak": 0.999467476
+ },
+ "self-osc.json": {
+  "samples": 192000,
+  "rms": 0.328373208,
+  "peak": 0.497680075
+ },
+ "sr44.json": {
+  "samples": 176400,
+  "rms": 0.08534923896,
+  "peak": 0.8772440896
+ },
+ "sr96.json": {
+  "samples": 288000,
+  "rms": 0.1570786349,
+  "peak": 0.9274935478
+ }
+}

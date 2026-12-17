@@ -1,0 +1,1 @@
+{"fs":48000,"seconds":3,"settings":{"choon":1,"chomix":60,"dlyon":1,"dlymix":45,"dlyfb":60,"dlypp":1,"revon":1,"revmix":40,"revsize":70},"transport":{"playing":true,"bpm":117},"events":[{"t":0.05,"on":60,"vel":100},{"t":0.35,"off":60},{"t":0.6,"on":67,"vel":100},{"t":0.8,"off":67}]}
